@@ -1,0 +1,2 @@
+[11:40 PM] Sale ID: fe7e75e6 | Emp: C7258 | Cust: joo | Item: DW2400-1 (x1) | Method: Debit Card | Total: RM599.00
+[11:53 PM] Sale ID: 8d4f3b21 | Emp: C6004 | Cust: loli | Item: DW2300-1 (x1) | Method: Cash | Total: RM399.00
